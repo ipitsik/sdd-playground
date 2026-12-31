@@ -1,0 +1,35 @@
+# Java / Maven
+target/
+*.class
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local AI agent configuration
+.codex/
+
+# DPP-style local working directories
+.work/
+.speckit/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+tmp/
+*.tmp
